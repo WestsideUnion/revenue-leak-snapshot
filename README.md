@@ -1,27 +1,27 @@
 # Revenue Leak Snapshot
 
-Open-source revenue leak calculator for local service businesses.
+A Westside Union open-source tool for estimating how much revenue a local service business may be losing from missed calls, slow callbacks, and quote follow-up gaps.
 
-It estimates how much revenue may be leaking from:
+This is not another generic AI prompt. It is a small operational diagnostic built around a simple belief:
 
-- missed calls
-- slow callbacks
-- quote follow-up gaps
-- unclear intake ownership
+> More leads do not fix a weak response system.
 
-Built by [Westside Union](https://github.com/WestsideUnion), the team behind Pivo.
+## What it produces
+
+- revenue leak estimate
+- risk score
+- missed-call / quote / speed-to-lead breakdown
+- prioritized recovery actions
+- 30-day pilot plan
+- JSON, Markdown, or branded HTML report
 
 ## Quick start
 
 ```bash
 npm install
-npm run snapshot
-```
-
-Or run directly:
-
-```bash
-node src/cli.js examples/plumbing-demo.json
+npm test
+node src/cli.js examples/plumbing-demo.json --format md
+node src/cli.js examples/plumbing-demo.json --format html --out report.html
 ```
 
 ## Example input
@@ -29,21 +29,23 @@ node src/cli.js examples/plumbing-demo.json
 ```json
 {
   "businessName": "Demo Plumbing Co.",
+  "segment": "plumbing",
   "monthlyCalls": 500,
   "missedCallRate": 0.12,
   "averageJobValue": 425,
   "bookingRate": 0.35,
   "quoteCount": 40,
-  "quoteCloseRate": 0.25
+  "quoteCloseRate": 0.25,
+  "averageCallbackDelayHours": 6
 }
 ```
 
-## Why this matters
+## Why Westside Union built this
 
-More leads do not fix a weak response system. Many local service businesses lose jobs after the phone rings because calls are missed, quotes are not followed up, or dispatch handoffs are unclear.
+Local service operators often buy more ads while the response system quietly drops jobs. This tool gives agencies, consultants, and operators a quick way to frame the problem before adding more software.
 
-This tool gives a simple first snapshot.
+It pairs naturally with deeper intake, dispatch, and follow-up systems like Pivo — but it stays open and useful on its own.
 
 ## Disclaimer
 
-This is an estimate, not financial advice. Use real business data where possible.
+This is a directional estimate, not financial advice. Use real business data where possible.

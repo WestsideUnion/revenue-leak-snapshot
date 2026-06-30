@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Demo Plumbing Co. Revenue Leak Snapshot</title>
+  <style>
+    :root { color-scheme: dark; --bg:#09090b; --card:#141417; --ink:#f8f5ee; --muted:#a9a29a; --gold:#d8b46a; --line:rgba(255,255,255,.12); }
+    body { margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:radial-gradient(circle at top left, rgba(216,180,106,.16), transparent 32rem), var(--bg); color:var(--ink); }
+    main { max-width: 860px; margin: 0 auto; padding: 56px 22px; }
+    article { border:1px solid var(--line); background:rgba(20,20,23,.84); border-radius:28px; padding:34px; box-shadow:0 28px 80px rgba(0,0,0,.38); }
+    h1 { font-size: clamp(2rem, 5vw, 4rem); line-height:1; margin:0 0 24px; letter-spacing:-.05em; }
+    h2 { color:var(--gold); margin-top:34px; }
+    h3 { margin-top:28px; }
+    p, li { color:var(--muted); line-height:1.7; }
+    strong { color:var(--ink); }
+    ul { padding-left: 1.2rem; }
+    hr { border:0; border-top:1px solid var(--line); margin:34px 0; }
+  </style>
+</head>
+<body><main><article><h1>Westside Union Revenue Leak Snapshot</h1>
+<h2>Demo Plumbing Co.</h2>
+<strong>Risk level:</strong> CRITICAL (80/100)
+<h3>Estimated leakage</h3>
+<li>Monthly leak: <strong>$11,666</strong></li>
+<li>Annualized leak: <strong>$139,995</strong></li>
+<li>Conservative monthly recovery target: <strong>$3,500</strong></li>
+<li>Aggressive monthly recovery target: <strong>$7,000</strong></li>
+<h3>Breakdown</h3>
+<li>Missed calls/month: 60</li>
+<li>Missed-call leak: $8,925</li>
+<li>Quote follow-up leak: $510</li>
+<li>Speed-to-lead leak: $2,231</li>
+<h3>Diagnosis</h3>
+<li>The plumbing response system is likely losing jobs before a human conversation starts.</li>
+<li>Quote volume is high enough that follow-up discipline can materially change revenue.</li>
+<li>Callback delay is creating speed-to-lead leakage; competitors may be reaching buyers first.</li>
+<li>The leak is large enough to justify a focused 14-day recovery sprint.</li>
+<h3>Priorities</h3>
+<li><strong>high:</strong> Create a same-day missed-call callback queue with a named owner.</li>
+<li><strong>high:</strong> Set a callback SLA and track calls not returned within 15 minutes.</li>
+<li><strong>medium:</strong> Add quote follow-up reminders at day 1, day 3, and day 7.</li>
+<li><strong>medium:</strong> Review intake and dispatch handoff daily until leakage drops.</li>
+<h3>30-day pilot plan</h3>
+<li>Week 1: measure missed calls, callback time, and quote follow-up ownership.</li>
+<li>Week 2: run a daily recovery queue for missed calls and stale quotes.</li>
+<li>Week 3: tighten dispatch handoff notes and owner accountability.</li>
+<li>Week 4: compare recovered opportunities and decide whether to automate deeper.</li>
+<h3>Assumptions</h3>
+<li>Monthly calls: 500</li>
+<li>Missed-call rate: 12.0%</li>
+<li>Average job value: $425</li>
+<li>Booking rate: 35.0%</li>
+<li>Quote count/month: 40</li>
+<li>Quote close rate: 25.0%</li>
+<li>Average callback delay: 6 hours</li>
+<hr />
+<p>Built by <strong>Westside Union</strong>. This estimate is directional, not financial advice.
+</p></article></main></body>
+</html>

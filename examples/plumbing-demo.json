@@ -1,10 +1,13 @@
 {
   "businessName": "Demo Plumbing Co.",
+  "segment": "plumbing",
   "monthlyCalls": 500,
   "missedCallRate": 0.12,
   "averageJobValue": 425,
   "bookingRate": 0.35,
   "quoteCount": 40,
   "quoteCloseRate": 0.25,
-  "quoteFollowupLift": 0.12
+  "quoteFollowupLift": 0.12,
+  "afterHoursRate": 0.18,
+  "averageCallbackDelayHours": 6
 }
