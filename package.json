@@ -1,0 +1,14 @@
+{
+  "name": "revenue-leak-snapshot",
+  "version": "0.1.0",
+  "description": "Open-source revenue leak calculator for local service businesses.",
+  "type": "module",
+  "bin": {
+    "revenue-leak-snapshot": "src/cli.js"
+  },
+  "scripts": {
+    "snapshot": "node src/cli.js examples/plumbing-demo.json",
+    "test": "node src/test.js"
+  },
+  "license": "MIT"
+}
